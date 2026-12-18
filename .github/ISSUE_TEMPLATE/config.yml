@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
+  - name: Ask a how-to question
+    url: https://discussions.unity.com/t/1744359
+    about: Questions about using Almanac go in its thread on Unity Discussions.
   - name: Email support privately
     url: mailto:support@norvmbega.com
     about: For anything you would rather not post publicly.

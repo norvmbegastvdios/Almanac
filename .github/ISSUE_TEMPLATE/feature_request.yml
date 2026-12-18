@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Check the roadmap first (<norvmbega.com roadmap URL>): it may already be planned. If it is, a thumbs-up on a matching issue helps us order the work.
+        Check the roadmap first (https://norvmbega.com/almanac/roadmap.html): it may already be planned. If it is, a thumbs-up on a matching issue helps us order the work.
   - type: textarea
     id: want
     attributes:

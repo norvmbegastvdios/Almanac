@@ -1,0 +1,26 @@
+name: Feature request
+description: Something you would like Almanac to do.
+labels: ["feature request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check the roadmap first (<norvmbega.com roadmap URL>): it may already be planned. If it is, a thumbs-up on a matching issue helps us order the work.
+  - type: textarea
+    id: want
+    attributes:
+      label: What you would like
+      description: What should Almanac do, and in which situation?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What it is for
+      description: The game or scene you are making, and what you do today without it.
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: Unity, URP and Almanac.
+      

@@ -1,0 +1,65 @@
+name: Bug report
+description: Something in Almanac does not work as the guide says it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. The more of this you fill in, the faster we can help. Please don't include passwords, licence keys or personal data.
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: Unity, URP and Almanac (Window › Package Manager), and FishNet if you use it.
+      placeholder: "Unity 6000.7.0f1, URP 17.7.0, Almanac 1.0.0, FishNet 4.6.x"
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Your setup
+      description: Render path (Forward, Forward+, Deferred), graphics API (Direct3D 11 or 12, Metal, Vulkan, OpenGL Core), colour space (Linear or Gamma), operating system, and whether Lit Builds By State (on Weather Visuals) is on.
+      placeholder: "Forward+, Direct3D 12, Linear, Windows 11, Lit Builds By State on"
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where it happens
+      multiple: true
+      options:
+        - In the Editor
+        - In a player build
+        - Single player
+        - Multiplayer, on the host
+        - Multiplayer, on a client
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Starting from a new scene or the Demo Level sample if you can.
+      placeholder: |
+        1. Open the Demo Level sample.
+        2. Set the weather to...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected, and what happened
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Console log
+      description: The full text of any errors or warnings, with the stack trace. For a player build, the Player.log (see the guide's Support page for where it is).
+      render: text
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshot or short video
+      description: For anything visual. You can drag files in here. A screenshot of the involved component's Inspector helps too.

@@ -8,7 +8,7 @@ Before you report, the guide's FAQ and Known limits pages may already have the a
 
 Other ways to reach us
 Email: support@norvmbega.com, for anything, including questions with project details you would rather not post publicly.
-Unity Discussions: the Almanac thread (), for how-to questions and announcements.
+Unity Discussions: the Almanac thread, for how-to questions and announcements.
 We usually reply within 2 business days.
 
 Please don't post
